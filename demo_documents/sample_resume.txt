@@ -1,0 +1,90 @@
+JOHN MICHAEL SMITH
+Computer Science Student | University of Michigan
+Email: johnsmith@umich.edu | Phone: (734) 555-0123
+Address: 1234 State Street, Ann Arbor, MI 48104
+LinkedIn: linkedin.com/in/johnsmithcs | GitHub: github.com/johnsmith
+
+EDUCATION
+University of Michigan, Ann Arbor, MI
+Bachelor of Science in Computer Science
+Expected Graduation: May 2024
+GPA: 3.85/4.0
+Relevant Coursework: Data Structures & Algorithms, Computer Organization, Linear Algebra, Machine Learning
+
+TECHNICAL SKILLS
+Programming Languages: Python, Java, C++, JavaScript, SQL
+Frameworks & Tools: React, Node.js, TensorFlow, PyTorch, Git, Docker
+Databases: MySQL, PostgreSQL, MongoDB
+Operating Systems: Windows, macOS, Linux
+
+EXPERIENCE
+Research Assistant | University of Michigan AI Lab | Jan 2023 - Present
+• Contribute to natural language processing research project
+• Implement machine learning models using Python and TensorFlow
+• Analyze large datasets and present findings to research team
+• Collaborate with graduate students on cutting-edge AI research
+
+Software Development Intern | TechCorp Solutions | Summer 2023
+• Developed web applications using React and Node.js
+• Implemented RESTful APIs and database integration
+• Participated in agile development process and code reviews
+• Contributed to team of 5 developers on client projects
+
+Peer Mentor | University of Michigan CS Department | Fall 2022 - Present
+• Mentor 15+ incoming computer science students
+• Conduct weekly study sessions and programming workshops
+• Help students with debugging and algorithm design
+• Provide guidance on academic planning and career development
+
+LEADERSHIP & ACTIVITIES
+President | Computer Science Student Association | Jan 2023 - Present
+• Lead organization of 200+ computer science students
+• Organize coding workshops and tech talks
+• Manage budget of $5,000 for events and activities
+• Coordinate with faculty and industry professionals
+
+Founder | Code for Good Initiative | Fall 2022 - Present
+• Partner with local nonprofits to develop software solutions
+• Lead team of 10 volunteers on community projects
+• Developed web application for local food bank (served 500+ families)
+• Raised $2,000 in funding for community technology initiatives
+
+Volunteer | Girls Who Code | Fall 2021 - Present
+• Teach programming to middle and high school girls
+• Develop curriculum for Python and web development courses
+• Mentor students in creating their first coding projects
+• Promote diversity and inclusion in computer science
+
+AWARDS & RECOGNITION
+• Dean's List: Fall 2022, Spring 2023, Fall 2023
+• Outstanding Student Leader Award, University of Michigan (2023)
+• First Place, University Hackathon (2022)
+• National Merit Scholarship Recipient (2021)
+
+PROJECTS
+AI-Powered Study Assistant | Python, TensorFlow | Fall 2023
+• Developed machine learning model to generate personalized study schedules
+• Implemented natural language processing for question answering
+• Created web interface using React and Flask
+• Achieved 85% accuracy in predicting optimal study times
+
+E-Commerce Platform | JavaScript, Node.js, MongoDB | Spring 2023
+• Built full-stack web application for online marketplace
+• Implemented user authentication and payment processing
+• Designed responsive UI with React and Material-UI
+• Deployed on AWS with Docker containerization
+
+Mobile Health App | React Native, Firebase | Fall 2022
+• Developed cross-platform mobile application for health tracking
+• Integrated with wearable devices for data collection
+• Implemented real-time data visualization and analytics
+• Collaborated with team of 4 students over 3-month period
+
+LANGUAGES
+• English (Native)
+• Spanish (Conversational)
+• French (Basic)
+
+
+
+

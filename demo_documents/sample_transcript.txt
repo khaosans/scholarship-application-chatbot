@@ -1,0 +1,49 @@
+UNIVERSITY OF MICHIGAN
+OFFICIAL TRANSCRIPT
+
+Student Information:
+Name: John Michael Smith
+Student ID: 12345678
+Date of Birth: March 15, 2002
+Email: johnsmith@umich.edu
+Phone: (734) 555-0123
+Address: 1234 State Street, Ann Arbor, MI 48104
+
+Academic Record:
+Major: Computer Science
+Expected Graduation: May 2024
+Current GPA: 3.85
+
+Course History:
+Fall 2023:
+- EECS 281: Data Structures and Algorithms - A
+- EECS 370: Introduction to Computer Organization - A-
+- MATH 214: Applied Linear Algebra - A
+- ENGLISH 125: First-Year Writing - B+
+
+Spring 2023:
+- EECS 183: Elementary Programming Concepts - A
+- MATH 116: Calculus II - A-
+- PHYSICS 140: General Physics I - B+
+- ECON 101: Principles of Economics I - A
+
+Fall 2022:
+- EECS 101: Introduction to Computers and Programming - A
+- MATH 115: Calculus I - A
+- CHEM 130: General Chemistry - B
+- PSYCH 111: Introduction to Psychology - A-
+
+Spring 2022:
+- MATH 105: Data, Functions, and Graphs - A
+- ENGLISH 124: College Writing - A-
+- SOC 100: Introduction to Sociology - A
+- PHIL 180: Introduction to Philosophy - B+
+
+Academic Standing: Good Standing
+Dean's List: Fall 2022, Spring 2023, Fall 2023
+
+This transcript is official and complete as of the date of issue.
+
+
+
+
